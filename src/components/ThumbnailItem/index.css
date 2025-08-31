@@ -1,0 +1,44 @@
+/* Thumbnail container */
+.thumbnail-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Thumbnail button */
+.thumb-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.thumb-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Thumbnail images */
+.thumb-btn img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  transition: filter 0.3s ease-in-out;
+}
+
+/* Active thumbnail - No blur */
+.active {
+  border: 2px solid white !important;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  filter: none;
+}
+
+/* Inactive thumbnails will have a blur effect */
+.inactive {
+  filter: blur(1px);
+  opacity: 0.6;
+}
